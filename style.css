@@ -1,0 +1,113 @@
+@font-face {
+    font-family: "Vazir";
+    src: url("../fonts/Vazir.eot");
+
+    src: url("../fonts/Vazir.woff2") format("woff2"); 
+    src: url("../fonts/Vazir.woff") format("woff"); 
+    src: url("../fonts/Vazir.ttf") format("truetype"); 
+}
+
+body{
+    font-family: "Vazir" !important;
+    border: #0b1941;
+}
+/* sidebar */
+.sidebar{
+    position: fixed;
+    width: 250px;
+    height: 100vh;
+    background-color: white;
+    transition: all 0.5s ease-out;
+    overflow-y: hidden;
+    z-index: 99;
+}
+/* scrollbar  */
+::-webkit-scrollbar{
+    width: 6px;
+}
+::-webkit-scrollbar-track{
+    background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb{
+    background: #aaa;
+    border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover{
+    background: #555;
+}
+.sidebar:hover{
+    overflow-y: auto;
+}
+.sidebar.inactive{
+    margin-right: -250px;
+}
+.sidebar-item{
+    margin-top: .5rem;
+}
+.sidebar-link{
+    text-decoration: none;
+    color: #25396f;
+    padding: 0.7rem 1rem;
+    display: flex;
+    align-items: center;
+    border-radius: 0.5rem;
+    transition: all 0.5s ;
+}
+.sidebar-link:hover{
+    background-color: #f0f1f5;
+}
+.sidebar-link i{
+   color: rgb(80, 72, 72);
+}
+.sidebar .sidebar-item.active .sidebar-link i{
+    color: white;
+}
+.sidebar .sidebar-item.active .sidebar-link{
+    background-color: #db710e;
+    color: white;
+}
+.sidebar .sidebar-item .sidebar-link{
+    cursor: pointer;
+}
+.sidebar .submenu{
+    list-style: none;
+}
+.sidebar .submenu .submenu-item a{
+    padding: 0.7rem 1rem;
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: #d48713;
+    transition: all 0.3s;
+}
+.sidebar .submenu .submenu-item:hover a{
+    margin-right: 0.3rem;
+}
+.bi-chevron-down{
+    font-size: 0.8rem;
+}
+/* main */
+.main{
+   background-color: rgb(99, 146, 99); 
+   transition: all 0.5s ease-out;
+}
+.main.active{
+   margin-right: 0;
+}
+.styles{
+    padding: 1rem !important;
+    border-bottom: none !important;
+    background-color: white !important;
+}
+.btn1{
+    background-color: rgb(216, 240, 248);
+}
+@media (min-width: 992px){
+    .main {
+        margin-right: 250px;
+    }
+}
+[x-cloak]{
+    display: none !important;
+}
